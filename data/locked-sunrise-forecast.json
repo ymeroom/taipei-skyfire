@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-11",
+  "date": "2026-12-06",
   "session": "sunrise",
-  "lockedAt": "2026-11-10T15:45:19.512Z",
+  "lockedAt": "2026-12-05T15:45:15.256Z",
   "skyfire": {
-    "score": 33,
+    "score": 35,
     "rating": {
       "level": "FAINT",
       "badge": "平淡暮光",
@@ -14,36 +14,36 @@
       "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 39,
-      "lowCloudPenalty": 30,
-      "horizonScore": 5,
-      "visibilityScore": 14,
-      "horizonClearance": 15,
-      "visKm": 23.5,
+      "cloudQualityScore": 17,
+      "lowCloudPenalty": 0,
+      "horizonScore": 12,
+      "visibilityScore": 0,
+      "horizonClearance": 39,
+      "visKm": 0.3,
       "aqi": 45,
       "aqiModifier": 2,
-      "clearSkyUncappedScore": 33
+      "clearSkyUncappedScore": 35
     },
     "diagnostics": [
       {
         "label": "高空卷雲 (6,000m+)",
         "status": "fair",
-        "desc": "高雲量僅 30%，上方缺少大面積紅色漫射反光板。"
+        "desc": "高雲量僅 21%，上方缺少大面積紅色漫射反光板。"
       },
       {
         "label": "中空雲層 (2,000-6,000m)",
-        "status": "fair",
-        "desc": "中雲量厚實 (66%)，層次豐富但需留意下方陰影。"
+        "status": "low",
+        "desc": "中雲量稀疏 (3%)，雲彩層次感較為單純。"
       },
       {
         "label": "遠方東方（太平洋/宜蘭外海）透光窗",
-        "status": "bad",
-        "desc": "低雲遮蔽高達 65%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
+        "status": "fair",
+        "desc": "低雲量約 18%，地平線具有部分透光縫隙，呈現局部霞光。"
       },
       {
         "label": "大氣能見度與通透度",
-        "status": "optimal",
-        "desc": "能見度優異（23.52 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+        "status": "bad",
+        "desc": "能見度受限（0.28 公里），霧霾或水氣可能使天色偏灰白。"
       }
     ],
     "photoTips": {
@@ -56,66 +56,66 @@
     }
   },
   "weather": {
-    "cloudHigh": 30,
-    "cloudMid": 66,
-    "cloudLow": 65,
-    "cloudTotal": 79,
-    "humidity": 85,
+    "cloudHigh": 21,
+    "cloudMid": 3,
+    "cloudLow": 18,
+    "cloudTotal": 38,
+    "humidity": 89,
     "precipProb": 0,
-    "visibilityKm": 23.5,
-    "aqiForecast": 53,
-    "pm25": 7.7,
-    "aod": 0.18
+    "visibilityKm": 0.3,
+    "aqiForecast": 64,
+    "pm25": 17.3,
+    "aod": 0.24
   },
   "stations": {
     "hongludi": {
-      "score": 33,
+      "score": 35,
       "rating": "平淡暮光",
       "color": "#7B88A8",
-      "beautyScore": 39,
+      "beautyScore": 38,
       "weather": {
-        "cloudHigh": 30,
-        "cloudMid": 66,
-        "cloudLow": 65,
-        "cloudTotal": 79,
-        "humidity": 85,
+        "cloudHigh": 21,
+        "cloudMid": 3,
+        "cloudLow": 18,
+        "cloudTotal": 38,
+        "humidity": 89,
         "precipProb": 0,
-        "visibilityKm": 23.5,
-        "aqiForecast": 53,
-        "pm25": 7.7,
-        "aod": 0.18
+        "visibilityKm": 0.3,
+        "aqiForecast": 64,
+        "pm25": 17.3,
+        "aod": 0.24
       },
       "metrics": {
-        "horizonClearance": 15,
-        "visKm": 23.5,
+        "horizonClearance": 39,
+        "visKm": 0.3,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 33
+        "clearSkyUncappedScore": 35
       }
     },
     "waimushan": {
-      "score": 7,
+      "score": 5,
       "rating": "陰沉沉寂",
       "color": "#5A6275",
-      "beautyScore": 13,
+      "beautyScore": 11,
       "weather": {
-        "cloudHigh": 33,
-        "cloudMid": 22,
-        "cloudLow": 65,
-        "cloudTotal": 77,
-        "humidity": 94,
-        "precipProb": 63,
-        "visibilityKm": 7.8,
-        "aqiForecast": 60,
-        "pm25": 15.3,
+        "cloudHigh": 47,
+        "cloudMid": 0,
+        "cloudLow": 73,
+        "cloudTotal": 85,
+        "humidity": 96,
+        "precipProb": 0,
+        "visibilityKm": 0.3,
+        "aqiForecast": 98,
+        "pm25": 47.7,
         "aod": 0.25
       },
       "metrics": {
-        "horizonClearance": 14,
-        "visKm": 7.8,
+        "horizonClearance": 4,
+        "visKm": 0.3,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 7
+        "clearSkyUncappedScore": 5
       }
     }
   }
