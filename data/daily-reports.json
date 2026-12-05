@@ -1,5 +1,122 @@
 [
   {
+    "id": "report-2026-12-06-sunrise",
+    "date": "2026-12-06",
+    "session": "sunrise",
+    "sessionLabel": "清晨日出",
+    "publishedAt": "2026-12-06T07:40:59.309380",
+    "publishTimeLabel": "09:00 定時發布",
+    "title": "2026-12-06 清晨日出實況觀測 vs. 模型預報總結",
+    "prediction": {
+      "score": 35,
+      "rating": "平淡暮光",
+      "color": "#7B88A8",
+      "highCloud": 21,
+      "midCloud": 3,
+      "lowCloud": 18,
+      "summary": "雲量偏少或光線受阻，主要為漸層藍調或柔和微光。",
+      "beautyScore": 38
+    },
+    "groundTruth": {
+      "score": null,
+      "rating": null,
+      "verdict": "PENDING",
+      "verdictBadge": "⏳ 實測待驗證",
+      "color": "#94A3B8",
+      "captureStatus": "capture_unavailable",
+      "fireCloud": {
+        "predicted": 35,
+        "peakScore": null,
+        "avgScore": null,
+        "peakOffsetMin": null,
+        "verdict": "PENDING",
+        "verdictBadge": "⏳ 無法比對",
+        "color": "#94A3B8"
+      },
+      "beauty": {
+        "predicted": 38,
+        "peakScore": null,
+        "avgScore": null,
+        "peakOffsetMin": null,
+        "verdict": "PENDING",
+        "verdictBadge": "⏳ 無法比對",
+        "color": "#94A3B8"
+      }
+    },
+    "stations": [
+      {
+        "name": "新北中和烘爐地",
+        "icon": "⛰️",
+        "tag": "新北觀光・雙北盆地俯瞰晨光",
+        "phasePrep": "—",
+        "phasePeak": "9 張縮時影格全數擷取失敗，本場無實測資料",
+        "phasePost": "—",
+        "forecast": "35 分（低雲 18%）",
+        "verdict": "⏳ 實測待驗證",
+        "verdictColor": "#94A3B8",
+        "fireCloud": {
+          "predicted": 35,
+          "peakScore": null,
+          "avgScore": null,
+          "peakOffsetMin": null,
+          "verdict": "PENDING",
+          "verdictBadge": "⏳ 無法比對",
+          "color": "#94A3B8"
+        },
+        "beauty": {
+          "predicted": 38,
+          "peakScore": null,
+          "avgScore": null,
+          "peakOffsetMin": null,
+          "verdict": "PENDING",
+          "verdictBadge": "⏳ 無法比對",
+          "color": "#94A3B8"
+        }
+      },
+      {
+        "name": "基隆外木山濱海",
+        "icon": "🌊",
+        "tag": "國海院・太平洋日出第一線",
+        "phasePrep": "—",
+        "phasePeak": "9 張縮時影格全數擷取失敗，本場無實測資料",
+        "phasePost": "—",
+        "forecast": "5 分（低雲 73%）",
+        "verdict": "⏳ 實測待驗證",
+        "verdictColor": "#94A3B8",
+        "fireCloud": {
+          "predicted": 5,
+          "peakScore": null,
+          "avgScore": null,
+          "peakOffsetMin": null,
+          "verdict": "PENDING",
+          "verdictBadge": "⏳ 無法比對",
+          "color": "#94A3B8"
+        },
+        "beauty": {
+          "predicted": 11,
+          "peakScore": null,
+          "avgScore": null,
+          "peakOffsetMin": null,
+          "verdict": "PENDING",
+          "verdictBadge": "⏳ 無法比對",
+          "color": "#94A3B8"
+        }
+      }
+    ],
+    "stationSummary": {
+      "verified": 0,
+      "pending": 2,
+      "bestStation": null,
+      "bestScore": null,
+      "worstError": null,
+      "meanError": null
+    },
+    "summaryAnalysis": {
+      "atmosphericReason": "預報雲量：高空 21% ／ 中空 3% ／ 低空 18%。",
+      "modelPerformance": "🔥 火燒雲：本場無實測。🌅 天空美感：本場無實測。"
+    }
+  },
+  {
     "id": "report-2026-12-05-sunset",
     "date": "2026-12-05",
     "session": "sunset",
