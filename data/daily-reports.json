@@ -1,5 +1,241 @@
 [
   {
+    "id": "report-2026-12-06-sunset",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "sessionLabel": "傍晚日落",
+    "publishedAt": "2026-12-06T19:48:00.987230",
+    "publishTimeLabel": "21:00 定時發布",
+    "title": "2026-12-06 傍晚日落實況觀測 vs. 模型預報總結",
+    "prediction": {
+      "score": 74,
+      "rating": "壯麗火燒雲",
+      "color": "#FF6B00",
+      "highCloud": 70,
+      "midCloud": 53,
+      "lowCloud": 0,
+      "summary": "雲層立體・霞光萬道！高中雲層層次豐富，強烈建議攜帶相機出景。",
+      "beautyScore": 71
+    },
+    "groundTruth": {
+      "score": 19,
+      "avgScore": 17.7,
+      "peakScore": 19,
+      "peakOffsetMin": 20,
+      "verdict": "MISMATCH",
+      "verdictAvg": "MISMATCH",
+      "verdictPeak": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "color": "#F87171",
+      "fireCloud": {
+        "predicted": 74,
+        "peakScore": 5,
+        "avgScore": 5.0,
+        "peakOffsetMin": 0,
+        "verdict": "MISMATCH",
+        "verdictBadge": "⚠️ 出現偏差需校準",
+        "color": "#F87171"
+      },
+      "beauty": {
+        "predicted": 71,
+        "peakScore": 19,
+        "avgScore": 17.7,
+        "peakOffsetMin": 20,
+        "verdict": "MISMATCH",
+        "verdictBadge": "⚠️ 出現偏差需校準",
+        "color": "#F87171"
+      }
+    },
+    "stations": [
+      {
+        "name": "台北大稻埕碼頭",
+        "icon": "⛵",
+        "tag": "臺北旅遊網 4K 直播・淡水河倒影晚霞",
+        "phasePrep": "—",
+        "phasePeak": "平均 17.7 分・峰值 19 分（T+20）",
+        "phasePost": "—",
+        "forecast": "74 分（低雲 0%）",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
+        "fireCloud": {
+          "predicted": 74,
+          "peakScore": 5,
+          "avgScore": 5.0,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        },
+        "beauty": {
+          "predicted": 71,
+          "peakScore": 19,
+          "avgScore": 17.7,
+          "peakOffsetMin": 20,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        }
+      },
+      {
+        "name": "台北貓空指南宮",
+        "icon": "⛩️",
+        "tag": "臺北旅遊網 4K 直播・高處俯瞰盆地火燒雲",
+        "phasePrep": "—",
+        "phasePeak": "平均 31.3 分・峰值 58 分（T+0）",
+        "phasePost": "—",
+        "forecast": "74 分（低雲 2%）",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
+        "fireCloud": {
+          "predicted": 74,
+          "peakScore": 25,
+          "avgScore": 9.4,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        },
+        "beauty": {
+          "predicted": 99,
+          "peakScore": 58,
+          "avgScore": 31.3,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        }
+      },
+      {
+        "name": "新北九份即時影像",
+        "icon": "🏮",
+        "tag": "新北觀光 4K 直播・山海交界落日",
+        "phasePrep": "—",
+        "phasePeak": "平均 21.0 分・峰值 32 分（T+20）",
+        "phasePost": "—",
+        "forecast": "72 分（低雲 0%）",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
+        "fireCloud": {
+          "predicted": 72,
+          "peakScore": 5,
+          "avgScore": 5.0,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        },
+        "beauty": {
+          "predicted": 84,
+          "peakScore": 32,
+          "avgScore": 21.0,
+          "peakOffsetMin": 20,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        }
+      },
+      {
+        "name": "新北八里左岸",
+        "icon": "🌊",
+        "tag": "新北觀光 4K 直播・淡江大橋與台灣海峽晚霞",
+        "phasePrep": "—",
+        "phasePeak": "平均 35.8 分・峰值 62 分（T+20）",
+        "phasePost": "—",
+        "forecast": "62 分（低雲 2%）",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
+        "fireCloud": {
+          "predicted": 62,
+          "peakScore": 5,
+          "avgScore": 5.0,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        },
+        "beauty": {
+          "predicted": 87,
+          "peakScore": 62,
+          "avgScore": 35.8,
+          "peakOffsetMin": 20,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        }
+      },
+      {
+        "name": "新北淡水漁人碼頭",
+        "icon": "🌉",
+        "tag": "新北觀光 4K 直播・情人橋烈焰落日",
+        "phasePrep": "—",
+        "phasePeak": "平均 27.6 分・峰值 55 分（T+20）",
+        "phasePost": "—",
+        "forecast": "62 分（低雲 2%）",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
+        "fireCloud": {
+          "predicted": 62,
+          "peakScore": 12,
+          "avgScore": 7.4,
+          "peakOffsetMin": 20,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        },
+        "beauty": {
+          "predicted": 91,
+          "peakScore": 55,
+          "avgScore": 27.6,
+          "peakOffsetMin": 20,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        }
+      },
+      {
+        "name": "台北象山看 101",
+        "icon": "🏙️",
+        "tag": "臺北旅遊網 4K 直播・101 與西方天際線",
+        "phasePrep": "—",
+        "phasePeak": "平均 15.7 分・峰值 31 分（T+20）",
+        "phasePost": "—",
+        "forecast": "74 分（低雲 2%）",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
+        "fireCloud": {
+          "predicted": 74,
+          "peakScore": 5,
+          "avgScore": 5.0,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
+        },
+        "beauty": {
+          "predicted": 42,
+          "peakScore": 31,
+          "avgScore": 15.7,
+          "peakOffsetMin": 20,
+          "verdict": "SLIGHT_DEVIATION",
+          "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+          "color": "#FBBF24"
+        }
+      }
+    ],
+    "stationSummary": {
+      "verified": 6,
+      "pending": 0,
+      "bestStation": "bali",
+      "bestScore": 62,
+      "worstError": 55,
+      "meanError": 26.8
+    },
+    "summaryAnalysis": {
+      "atmosphericReason": "預報雲量：高空 70% ／ 中空 53% ／ 低空 0%。",
+      "modelPerformance": "🔥 火燒雲：預報 74 分，實測平均 5.0 分、峰值 5 分（峰值誤差 69 分）。🌅 天空美感：預報 71 分，實測平均 17.7 分、峰值 19 分（T+20，峰值誤差 52 分）。"
+    }
+  },
+  {
     "id": "report-2026-12-06-sunrise",
     "date": "2026-12-06",
     "session": "sunrise",
