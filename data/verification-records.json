@@ -44,17 +44,17 @@
       ]
     },
     "verification": {
-      "avgScore": 13.1,
-      "peakScore": 26,
+      "avgScore": 12.8,
+      "peakScore": 25,
       "peakOffsetMin": -10,
       "peakSide": "pre-sunrise",
-      "verifiedAt": "2026-12-06T23:41:16.680778+00:00",
+      "verifiedAt": "2026-12-07T01:01:09.791228+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 37.9,
+      "errorAvgAbsolute": 38.2,
       "verdictAvg": "MISMATCH",
       "verdictAvgBadge": "⚠️ 出現偏差需校準",
-      "errorPeakAbsolute": 25,
+      "errorPeakAbsolute": 26,
       "verdictPeak": "MISMATCH",
       "verdictPeakBadge": "⚠️ 出現偏差需校準",
       "fireCloud": {
@@ -71,7 +71,7 @@
       },
       "beauty": {
         "predicted": 41,
-        "errorPeakAbsolute": 15,
+        "errorPeakAbsolute": 16,
         "verdictPeak": "SLIGHT_DEVIATION",
         "verdictPeakBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)"
       }
@@ -122,25 +122,25 @@
       ]
     },
     "verification": {
-      "avgScore": 8.3,
-      "peakScore": 12,
-      "peakOffsetMin": 0,
+      "avgScore": 7.3,
+      "peakScore": 5,
+      "peakOffsetMin": -40,
       "peakSide": "pre-sunrise",
-      "verifiedAt": "2026-12-06T23:41:16.680097+00:00",
+      "verifiedAt": "2026-12-07T01:01:09.790263+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 3.3000000000000007,
+      "errorAvgAbsolute": 2.3,
       "verdictAvg": "EXACT_MATCH",
       "verdictAvgBadge": "🎯 極致精準 (誤差 ≤ 8分)",
-      "errorPeakAbsolute": 7,
+      "errorPeakAbsolute": 0,
       "verdictPeak": "EXACT_MATCH",
       "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)",
       "fireCloud": {
         "avgScore": 5.0,
         "peakScore": 5,
         "peakOffsetMin": 0,
-        "okFrameCount": 5,
-        "unreadableFrameCount": 4,
+        "okFrameCount": 4,
+        "unreadableFrameCount": 5,
         "scorerVersion": 2,
         "predicted": 5,
         "errorPeakAbsolute": 0,
@@ -149,7 +149,7 @@
       },
       "beauty": {
         "predicted": 11,
-        "errorPeakAbsolute": 1,
+        "errorPeakAbsolute": 6,
         "verdictPeak": "EXACT_MATCH",
         "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)"
       }
