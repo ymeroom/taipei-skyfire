@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "session": "sunrise",
-  "lockedAt": "2026-12-06T15:45:17.728Z",
+  "lockedAt": "2026-12-07T15:45:15.981Z",
   "skyfire": {
-    "score": 51,
+    "score": 10,
     "rating": {
-      "level": "MODERATE",
-      "badge": "局部霞光",
-      "icon": "⛅",
-      "color": "#E5A50A",
-      "secondaryColor": "#3A86FF",
-      "summary": "局部泛紅・唯美溫潤。地平線或天際線邊緣可見金橘色光芒。",
-      "bgGradient": "linear-gradient(135deg, rgba(229,165,10,0.25) 0%, rgba(58,134,255,0.15) 100%)"
+      "level": "CLEAR",
+      "badge": "晴空無雲",
+      "icon": "🌇",
+      "color": "#7B88A8",
+      "secondaryColor": "#A0AEC0",
+      "summary": "高中空幾乎無雲，沒有雲層可被染紅，不會有火燒雲；地平線的橘色暮光請看各機位的天空美感分。",
+      "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 15,
+      "cloudQualityScore": 5,
       "lowCloudPenalty": 0,
-      "horizonScore": 16,
-      "visibilityScore": 15,
-      "horizonClearance": 53,
-      "visKm": 24.3,
+      "horizonScore": 21,
+      "visibilityScore": 1,
+      "horizonClearance": 69,
+      "visKm": 1.2,
       "aqi": 45,
       "aqiModifier": 2,
-      "clearSkyUncappedScore": 51
+      "clearSkyUncappedScore": 32
     },
     "diagnostics": [
       {
-        "label": "高空卷層雲 (6,000m+)",
-        "status": "fair",
-        "desc": "高雲量偏高 (100%)，漫射面積大但光線穿透度可能稍微受限。"
+        "label": "高空卷雲 (6,000m+)",
+        "status": "low",
+        "desc": "高雲量僅 5%，上方缺少大面積紅色漫射反光板。"
       },
       {
         "label": "中空雲層 (2,000-6,000m)",
         "status": "low",
-        "desc": "中雲量稀疏 (8%)，雲彩層次感較為單純。"
+        "desc": "中雲量稀疏 (2%)，雲彩層次感較為單純。"
       },
       {
         "label": "遠方東方（太平洋/宜蘭外海）透光窗",
         "status": "fair",
-        "desc": "低雲量約 3%，地平線具有部分透光縫隙，呈現局部霞光。"
+        "desc": "低雲量約 10%，地平線具有部分透光縫隙，呈現局部霞光。"
       },
       {
         "label": "大氣能見度與通透度",
-        "status": "optimal",
-        "desc": "能見度優異（24.3 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+        "status": "bad",
+        "desc": "能見度受限（1.22 公里），霧霾或水氣可能使天色偏灰白。"
       }
     ],
     "photoTips": {
-      "bestTime": "日出前 20 分鐘至日出刻",
-      "whiteBalance": "建議 6000K - 7000K 增強夕陽色彩飽和度",
-      "filter": "可搭配 CPL 偏光鏡增強雲層對比度",
-      "exposure": "曝光補償 -0.3 EV 至 -0.7 EV",
-      "lens": "標準變焦鏡頭 (24-70mm)，取景聚焦於地平線光芒交會處與地景輪廓",
-      "mobileTip": "建議開啟手機 HDR 模式，並利用三分法將地平線置於下 1/3 處。"
+      "bestTime": "日出前 35-20 分鐘之藍調時段",
+      "whiteBalance": "色溫設為 3800K - 4500K 拍出城市冷冽深藍氛圍",
+      "filter": "長曝減光鏡 (ND64/ND1000) 霧化雲流或車軌",
+      "exposure": "建議使用腳架進行 10-30 秒慢速長曝",
+      "lens": "廣角至中望遠，適合捕捉台北夜景、橋樑車軌與建築點燈",
+      "mobileTip": "切換至手機「夜景模式 (Night Mode)」，藉由多幀降噪紀錄城市藍調夜景。"
     }
   },
   "weather": {
-    "cloudHigh": 100,
-    "cloudMid": 8,
-    "cloudLow": 3,
-    "cloudTotal": 100,
-    "humidity": 88,
-    "precipProb": 0,
-    "visibilityKm": 24.3,
-    "aqiForecast": 76,
-    "pm25": 22.4,
-    "aod": 0.49
+    "cloudHigh": 5,
+    "cloudMid": 2,
+    "cloudLow": 10,
+    "cloudTotal": 16,
+    "humidity": 91,
+    "precipProb": 1,
+    "visibilityKm": 1.2,
+    "aqiForecast": 81,
+    "pm25": 21.6,
+    "aod": 0.45
   },
   "stations": {
     "hongludi": {
-      "score": 51,
-      "rating": "局部霞光",
-      "color": "#E5A50A",
-      "beautyScore": 41,
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 38,
       "weather": {
-        "cloudHigh": 100,
-        "cloudMid": 8,
-        "cloudLow": 3,
-        "cloudTotal": 100,
-        "humidity": 88,
-        "precipProb": 0,
-        "visibilityKm": 24.3,
-        "aqiForecast": 76,
-        "pm25": 22.4,
-        "aod": 0.49
+        "cloudHigh": 5,
+        "cloudMid": 2,
+        "cloudLow": 10,
+        "cloudTotal": 16,
+        "humidity": 91,
+        "precipProb": 1,
+        "visibilityKm": 1.2,
+        "aqiForecast": 81,
+        "pm25": 21.6,
+        "aod": 0.45
       },
       "metrics": {
-        "horizonClearance": 53,
-        "visKm": 24.3,
+        "horizonClearance": 69,
+        "visKm": 1.2,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 51
+        "clearSkyUncappedScore": 32
       }
     },
     "waimushan": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "beautyScore": 11,
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 20,
       "weather": {
-        "cloudHigh": 99,
-        "cloudMid": 13,
-        "cloudLow": 73,
-        "cloudTotal": 100,
-        "humidity": 95,
-        "precipProb": 0,
-        "visibilityKm": 0.3,
-        "aqiForecast": 104,
-        "pm25": 48,
-        "aod": 0.21
+        "cloudHigh": 4,
+        "cloudMid": 1,
+        "cloudLow": 0,
+        "cloudTotal": 5,
+        "humidity": 92,
+        "precipProb": 3,
+        "visibilityKm": 22.4,
+        "aqiForecast": 118,
+        "pm25": 55.9,
+        "aod": 0.3
       },
       "metrics": {
-        "horizonClearance": 0,
-        "visKm": 0.3,
+        "horizonClearance": 83,
+        "visKm": 22.4,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
+        "clearSkyUncappedScore": 48
       }
     }
   }
