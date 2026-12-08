@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "session": "sunrise",
-  "lockedAt": "2026-12-07T15:45:15.981Z",
+  "lockedAt": "2026-12-08T15:45:20.936Z",
   "skyfire": {
-    "score": 10,
+    "score": 5,
     "rating": {
-      "level": "CLEAR",
-      "badge": "晴空無雲",
-      "icon": "🌇",
-      "color": "#7B88A8",
-      "secondaryColor": "#A0AEC0",
-      "summary": "高中空幾乎無雲，沒有雲層可被染紅，不會有火燒雲；地平線的橘色暮光請看各機位的天空美感分。",
-      "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
+      "level": "OVERCAST",
+      "badge": "陰沉沉寂",
+      "icon": "☁️",
+      "color": "#5A6275",
+      "secondaryColor": "#394150",
+      "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
+      "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 5,
-      "lowCloudPenalty": 0,
-      "horizonScore": 21,
-      "visibilityScore": 1,
-      "horizonClearance": 69,
-      "visKm": 1.2,
+      "cloudQualityScore": 19,
+      "lowCloudPenalty": 48,
+      "horizonScore": 0,
+      "visibilityScore": 2,
+      "horizonClearance": 0,
+      "visKm": 2.2,
       "aqi": 45,
       "aqiModifier": 2,
-      "clearSkyUncappedScore": 32
+      "clearSkyUncappedScore": 5
     },
     "diagnostics": [
       {
         "label": "高空卷雲 (6,000m+)",
         "status": "low",
-        "desc": "高雲量僅 5%，上方缺少大面積紅色漫射反光板。"
+        "desc": "高雲量僅 0%，上方缺少大面積紅色漫射反光板。"
       },
       {
-        "label": "中空雲層 (2,000-6,000m)",
-        "status": "low",
-        "desc": "中雲量稀疏 (2%)，雲彩層次感較為單純。"
+        "label": "中空立體高積雲 (2,000-6,000m)",
+        "status": "optimal",
+        "desc": "中雲量達 38%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
       },
       {
         "label": "遠方東方（太平洋/宜蘭外海）透光窗",
-        "status": "fair",
-        "desc": "低雲量約 10%，地平線具有部分透光縫隙，呈現局部霞光。"
+        "status": "bad",
+        "desc": "低雲遮蔽高達 91%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
       },
       {
         "label": "大氣能見度與通透度",
         "status": "bad",
-        "desc": "能見度受限（1.22 公里），霧霾或水氣可能使天色偏灰白。"
+        "desc": "能見度受限（2.24 公里），霧霾或水氣可能使天色偏灰白。"
       }
     ],
     "photoTips": {
@@ -56,66 +56,66 @@
     }
   },
   "weather": {
-    "cloudHigh": 5,
-    "cloudMid": 2,
-    "cloudLow": 10,
-    "cloudTotal": 16,
-    "humidity": 91,
-    "precipProb": 1,
-    "visibilityKm": 1.2,
-    "aqiForecast": 81,
-    "pm25": 21.6,
-    "aod": 0.45
+    "cloudHigh": 0,
+    "cloudMid": 38,
+    "cloudLow": 91,
+    "cloudTotal": 92,
+    "humidity": 90,
+    "precipProb": 16,
+    "visibilityKm": 2.2,
+    "aqiForecast": 54,
+    "pm25": 3.7,
+    "aod": 0.09
   },
   "stations": {
     "hongludi": {
-      "score": 10,
-      "rating": "晴空無雲",
-      "color": "#7B88A8",
-      "beautyScore": 38,
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "beautyScore": 33,
       "weather": {
-        "cloudHigh": 5,
-        "cloudMid": 2,
-        "cloudLow": 10,
-        "cloudTotal": 16,
-        "humidity": 91,
-        "precipProb": 1,
-        "visibilityKm": 1.2,
-        "aqiForecast": 81,
-        "pm25": 21.6,
-        "aod": 0.45
+        "cloudHigh": 0,
+        "cloudMid": 38,
+        "cloudLow": 91,
+        "cloudTotal": 92,
+        "humidity": 90,
+        "precipProb": 16,
+        "visibilityKm": 2.2,
+        "aqiForecast": 54,
+        "pm25": 3.7,
+        "aod": 0.09
       },
       "metrics": {
-        "horizonClearance": 69,
-        "visKm": 1.2,
+        "horizonClearance": 0,
+        "visKm": 2.2,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 32
+        "clearSkyUncappedScore": 5
       }
     },
     "waimushan": {
-      "score": 10,
-      "rating": "晴空無雲",
-      "color": "#7B88A8",
-      "beautyScore": 20,
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "beautyScore": 12,
       "weather": {
-        "cloudHigh": 4,
-        "cloudMid": 1,
-        "cloudLow": 0,
-        "cloudTotal": 5,
-        "humidity": 92,
-        "precipProb": 3,
-        "visibilityKm": 22.4,
-        "aqiForecast": 118,
-        "pm25": 55.9,
-        "aod": 0.3
+        "cloudHigh": 9,
+        "cloudMid": 19,
+        "cloudLow": 100,
+        "cloudTotal": 100,
+        "humidity": 98,
+        "precipProb": 92,
+        "visibilityKm": 2.7,
+        "aqiForecast": 73,
+        "pm25": 12.3,
+        "aod": 0.22
       },
       "metrics": {
-        "horizonClearance": 83,
-        "visKm": 22.4,
+        "horizonClearance": 0,
+        "visKm": 2.7,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 48
+        "clearSkyUncappedScore": 5
       }
     }
   }
