@@ -1,5 +1,157 @@
 [
   {
+    "id": "rec-2026-12-10-sunrise-hongludi",
+    "date": "2026-12-10",
+    "session": "sunrise",
+    "station": "hongludi",
+    "targetTime": "2026-12-09T22:29:17.803000+00:00",
+    "source": "烘爐地（縮時多影格）",
+    "prediction": {
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "beautyScore": 33,
+      "clearSkyUncappedScore": 5,
+      "highCloud": 53,
+      "midCloud": 90,
+      "lowCloud": 100,
+      "totalCloud": 100,
+      "humidity": 94,
+      "precipProb": 96,
+      "horizonClearance": 0,
+      "visibilityKm": 3.6,
+      "aqi": 45,
+      "aqiForecast": 29,
+      "pm25": 2.4,
+      "aod": 0.14,
+      "isSimulated": false,
+      "lockedAt": "2026-12-09T15:45:19.973Z"
+    },
+    "capture": {
+      "kind": "timelapse-multi-frame",
+      "frameCount": 9,
+      "okFrameCount": 7,
+      "offsetsMin": [
+        -40,
+        -30,
+        -20,
+        -10,
+        0,
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "verification": {
+      "avgScore": 17.7,
+      "peakScore": 44,
+      "peakOffsetMin": -10,
+      "peakSide": "pre-sunrise",
+      "verifiedAt": "2026-12-09T23:41:08.556849+00:00",
+      "beautyScorerVersion": 2,
+      "status": "verified_completed",
+      "errorAvgAbsolute": 12.7,
+      "verdictAvg": "SLIGHT_DEVIATION",
+      "verdictAvgBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "errorPeakAbsolute": 39,
+      "verdictPeak": "MISMATCH",
+      "verdictPeakBadge": "⚠️ 出現偏差需校準",
+      "fireCloud": {
+        "avgScore": 5.0,
+        "peakScore": 5,
+        "peakOffsetMin": -40,
+        "okFrameCount": 7,
+        "unreadableFrameCount": 0,
+        "scorerVersion": 2,
+        "predicted": 5,
+        "errorPeakAbsolute": 0,
+        "verdictPeak": "EXACT_MATCH",
+        "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)"
+      },
+      "beauty": {
+        "predicted": 33,
+        "errorPeakAbsolute": 11,
+        "verdictPeak": "SLIGHT_DEVIATION",
+        "verdictPeakBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)"
+      }
+    }
+  },
+  {
+    "id": "rec-2026-12-10-sunrise-waimushan",
+    "date": "2026-12-10",
+    "session": "sunrise",
+    "station": "waimushan",
+    "targetTime": "2026-12-09T22:29:17.803000+00:00",
+    "source": "外木山（縮時多影格）",
+    "prediction": {
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "beautyScore": 12,
+      "clearSkyUncappedScore": 5,
+      "highCloud": 59,
+      "midCloud": 73,
+      "lowCloud": 100,
+      "totalCloud": 100,
+      "humidity": 95,
+      "precipProb": 100,
+      "horizonClearance": 0,
+      "visibilityKm": 3,
+      "aqi": 45,
+      "aqiForecast": 50,
+      "pm25": 6.8,
+      "aod": 0.16,
+      "isSimulated": false,
+      "lockedAt": "2026-12-09T15:45:19.973Z"
+    },
+    "capture": {
+      "kind": "timelapse-multi-frame",
+      "frameCount": 9,
+      "okFrameCount": 9,
+      "offsetsMin": [
+        -40,
+        -30,
+        -20,
+        -10,
+        0,
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "verification": {
+      "avgScore": 6.6,
+      "peakScore": 5,
+      "peakOffsetMin": -40,
+      "peakSide": "pre-sunrise",
+      "verifiedAt": "2026-12-09T23:41:08.554284+00:00",
+      "beautyScorerVersion": 2,
+      "status": "verified_completed",
+      "errorAvgAbsolute": 1.5999999999999996,
+      "verdictAvg": "EXACT_MATCH",
+      "verdictAvgBadge": "🎯 極致精準 (誤差 ≤ 8分)",
+      "errorPeakAbsolute": 0,
+      "verdictPeak": "EXACT_MATCH",
+      "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)",
+      "fireCloud": {
+        "avgScore": null,
+        "peakScore": null,
+        "peakOffsetMin": null,
+        "okFrameCount": 0,
+        "unreadableFrameCount": 9,
+        "scorerVersion": 2
+      },
+      "beauty": {
+        "predicted": 12,
+        "errorPeakAbsolute": 7,
+        "verdictPeak": "EXACT_MATCH",
+        "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)"
+      }
+    }
+  },
+  {
     "id": "rec-2026-12-09-sunset-maokong",
     "date": "2026-12-09",
     "session": "sunset",
