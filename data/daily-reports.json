@@ -18,32 +18,32 @@
       "beautyScore": 57
     },
     "groundTruth": {
-      "score": 15.7,
-      "avgScore": 15.7,
-      "peakScore": null,
-      "peakOffsetMin": null,
+      "score": 17,
+      "avgScore": 14.8,
+      "peakScore": 17,
+      "peakOffsetMin": 10,
       "verdict": "MISMATCH",
       "verdictAvg": "MISMATCH",
-      "verdictPeak": null,
-      "verdictBadge": "⚠️ 出現偏差需校準（平均 15.7 分）",
+      "verdictPeak": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
       "color": "#F87171",
       "fireCloud": {
         "predicted": 51,
-        "peakScore": null,
-        "avgScore": null,
-        "peakOffsetMin": null,
-        "verdict": "PENDING",
-        "verdictBadge": "⏳ 無法比對",
-        "color": "#94A3B8"
+        "peakScore": 5,
+        "avgScore": 5.0,
+        "peakOffsetMin": 0,
+        "verdict": "MISMATCH",
+        "verdictBadge": "⚠️ 出現偏差需校準",
+        "color": "#F87171"
       },
       "beauty": {
         "predicted": 57,
-        "peakScore": null,
-        "avgScore": 15.7,
-        "peakOffsetMin": null,
-        "verdict": "PENDING",
-        "verdictBadge": "⏳ 無法比對",
-        "color": "#94A3B8"
+        "peakScore": 17,
+        "avgScore": 14.8,
+        "peakOffsetMin": 10,
+        "verdict": "MISMATCH",
+        "verdictBadge": "⚠️ 出現偏差需校準",
+        "color": "#F87171"
       }
     },
     "stations": [
@@ -52,28 +52,28 @@
         "icon": "⛵",
         "tag": "臺北旅遊網 4K 直播・淡水河倒影晚霞",
         "phasePrep": "—",
-        "phasePeak": "平均 15.7 分・峰值 —",
+        "phasePeak": "平均 14.8 分・峰值 17 分（T+10）",
         "phasePost": "—",
         "forecast": "51 分（低雲 26%）",
         "verdict": "⚠️ 出現偏差需校準",
         "verdictColor": "#F87171",
         "fireCloud": {
           "predicted": 51,
-          "peakScore": null,
-          "avgScore": null,
-          "peakOffsetMin": null,
-          "verdict": "PENDING",
-          "verdictBadge": "⏳ 無法比對",
-          "color": "#94A3B8"
+          "peakScore": 5,
+          "avgScore": 5.0,
+          "peakOffsetMin": 0,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
         },
         "beauty": {
           "predicted": 57,
-          "peakScore": null,
-          "avgScore": 15.7,
-          "peakOffsetMin": null,
-          "verdict": "PENDING",
-          "verdictBadge": "⏳ 無法比對",
-          "color": "#94A3B8"
+          "peakScore": 17,
+          "avgScore": 14.8,
+          "peakOffsetMin": 10,
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
         }
       },
       {
@@ -81,7 +81,7 @@
         "icon": "⛩️",
         "tag": "臺北旅遊網 4K 直播・高處俯瞰盆地火燒雲",
         "phasePrep": "—",
-        "phasePeak": "平均 16.8 分・峰值 18 分（T+10）",
+        "phasePeak": "平均 15.3 分・峰值 17 分（T+10）",
         "phasePost": "—",
         "forecast": "5 分（低雲 72%）",
         "verdict": "⚠️ 出現偏差需校準",
@@ -97,8 +97,8 @@
         },
         "beauty": {
           "predicted": 59,
-          "peakScore": 18,
-          "avgScore": 16.8,
+          "peakScore": 17,
+          "avgScore": 15.3,
           "peakOffsetMin": 10,
           "verdict": "MISMATCH",
           "verdictBadge": "⚠️ 出現偏差需校準",
@@ -110,11 +110,11 @@
         "icon": "🏮",
         "tag": "新北觀光 4K 直播・山海交界落日",
         "phasePrep": "—",
-        "phasePeak": "平均 14.7 分・峰值 38 分（T+20）",
+        "phasePeak": "平均 14.6 分・峰值 27 分（T+20）",
         "phasePost": "—",
         "forecast": "5 分（低雲 100%）",
-        "verdict": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-        "verdictColor": "#FBBF24",
+        "verdict": "🎯 極致精準 (誤差 ≤ 8分)",
+        "verdictColor": "#4ADE80",
         "fireCloud": {
           "predicted": 5,
           "peakScore": 5,
@@ -126,12 +126,12 @@
         },
         "beauty": {
           "predicted": 27,
-          "peakScore": 38,
-          "avgScore": 14.7,
+          "peakScore": 27,
+          "avgScore": 14.6,
           "peakOffsetMin": 20,
-          "verdict": "SLIGHT_DEVIATION",
-          "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-          "color": "#FBBF24"
+          "verdict": "EXACT_MATCH",
+          "verdictBadge": "🎯 極致精準 (誤差 ≤ 8分)",
+          "color": "#4ADE80"
         }
       },
       {
@@ -139,7 +139,7 @@
         "icon": "🌊",
         "tag": "新北觀光 4K 直播・淡江大橋與台灣海峽晚霞",
         "phasePrep": "—",
-        "phasePeak": "平均 17.2 分・峰值 33 分（T+20）",
+        "phasePeak": "平均 17.4 分・峰值 32 分（T+20）",
         "phasePost": "—",
         "forecast": "36 分（低雲 19%）",
         "verdict": "⚠️ 出現偏差需校準",
@@ -155,8 +155,8 @@
         },
         "beauty": {
           "predicted": 66,
-          "peakScore": 33,
-          "avgScore": 17.2,
+          "peakScore": 32,
+          "avgScore": 17.4,
           "peakOffsetMin": 20,
           "verdict": "MISMATCH",
           "verdictBadge": "⚠️ 出現偏差需校準",
@@ -168,7 +168,7 @@
         "icon": "🌉",
         "tag": "新北觀光 4K 直播・情人橋烈焰落日",
         "phasePrep": "—",
-        "phasePeak": "平均 21.4 分・峰值 39 分（T+20）",
+        "phasePeak": "平均 19.7 分・峰值 38 分（T+20）",
         "phasePost": "—",
         "forecast": "34 分（低雲 19%）",
         "verdict": "⚠️ 出現偏差需校準",
@@ -184,8 +184,8 @@
         },
         "beauty": {
           "predicted": 88,
-          "peakScore": 39,
-          "avgScore": 21.4,
+          "peakScore": 38,
+          "avgScore": 19.7,
           "peakOffsetMin": 20,
           "verdict": "MISMATCH",
           "verdictBadge": "⚠️ 出現偏差需校準",
@@ -197,11 +197,11 @@
         "icon": "🏙️",
         "tag": "臺北旅遊網 4K 直播・101 與西方天際線",
         "phasePrep": "—",
-        "phasePeak": "平均 16.7 分・峰值 41 分（T+20）",
+        "phasePeak": "平均 17.3 分・峰值 43 分（T+20）",
         "phasePost": "—",
         "forecast": "5 分（低雲 72%）",
-        "verdict": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-        "verdictColor": "#FBBF24",
+        "verdict": "⚠️ 出現偏差需校準",
+        "verdictColor": "#F87171",
         "fireCloud": {
           "predicted": 5,
           "peakScore": 5,
@@ -213,12 +213,12 @@
         },
         "beauty": {
           "predicted": 23,
-          "peakScore": 41,
-          "avgScore": 16.7,
+          "peakScore": 43,
+          "avgScore": 17.3,
           "peakOffsetMin": 20,
-          "verdict": "SLIGHT_DEVIATION",
-          "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-          "color": "#FBBF24"
+          "verdict": "MISMATCH",
+          "verdictBadge": "⚠️ 出現偏差需校準",
+          "color": "#F87171"
         }
       }
     ],
@@ -226,13 +226,13 @@
       "verified": 6,
       "pending": 0,
       "bestStation": "xiangshan",
-      "bestScore": 41,
-      "worstError": 36,
-      "meanError": 20.9
+      "bestScore": 43,
+      "worstError": 38,
+      "meanError": 19.0
     },
     "summaryAnalysis": {
       "atmosphericReason": "預報雲量：高空 91% ／ 中空 70% ／ 低空 26%。",
-      "modelPerformance": "🔥 火燒雲：本場無實測。🌅 天空美感：本場無實測。"
+      "modelPerformance": "🔥 火燒雲：預報 51 分，實測平均 5.0 分、峰值 5 分（峰值誤差 46 分）。🌅 天空美感：預報 57 分，實測平均 14.8 分、峰值 17 分（T+10，峰值誤差 40 分）。"
     }
   },
   {
