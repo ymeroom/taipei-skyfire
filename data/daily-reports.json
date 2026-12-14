@@ -194,7 +194,7 @@
         "icon": "🏙️",
         "tag": "臺北旅遊網 4K 直播・101 與西方天際線",
         "phasePrep": "—",
-        "phasePeak": "平均 15.4 分・峰值 26 分（T+20）",
+        "phasePeak": "平均 15.6 分・峰值 26 分（T+20）",
         "phasePost": "—",
         "forecast": "5 分（低雲 87%）",
         "verdict": "🎯 極致精準 (誤差 ≤ 8分)",
@@ -211,7 +211,7 @@
         "beauty": {
           "predicted": 26,
           "peakScore": 26,
-          "avgScore": 15.4,
+          "avgScore": 15.6,
           "peakOffsetMin": 20,
           "verdict": "EXACT_MATCH",
           "verdictBadge": "🎯 極致精準 (誤差 ≤ 8分)",
