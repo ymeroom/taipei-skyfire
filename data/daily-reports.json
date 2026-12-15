@@ -35,9 +35,9 @@
       },
       "beauty": {
         "predicted": null,
-        "peakScore": 19,
-        "avgScore": 19.3,
-        "peakOffsetMin": -20,
+        "peakScore": 38,
+        "avgScore": 21.0,
+        "peakOffsetMin": 0,
         "verdict": "PENDING",
         "verdictBadge": "⏳ 無法比對",
         "color": "#94A3B8"
@@ -49,7 +49,7 @@
         "icon": "⛰️",
         "tag": "新北觀光・雙北盆地俯瞰晨光",
         "phasePrep": "—",
-        "phasePeak": "平均 19.3 分・峰值 19 分（找不到鎖定預測，無法算誤差）",
+        "phasePeak": "平均 21.0 分・峰值 38 分（找不到鎖定預測，無法算誤差）",
         "phasePost": "—",
         "forecast": "—",
         "verdict": "⏳ 實測待驗證",
@@ -65,9 +65,9 @@
         },
         "beauty": {
           "predicted": null,
-          "peakScore": 19,
-          "avgScore": 19.3,
-          "peakOffsetMin": -20,
+          "peakScore": 38,
+          "avgScore": 21.0,
+          "peakOffsetMin": 0,
           "verdict": "PENDING",
           "verdictBadge": "⏳ 無法比對",
           "color": "#94A3B8"
@@ -78,7 +78,7 @@
         "icon": "🌊",
         "tag": "國海院・太平洋日出第一線",
         "phasePrep": "—",
-        "phasePeak": "平均 5.6 分・峰值 5 分（找不到鎖定預測，無法算誤差）",
+        "phasePeak": "平均 5.0 分・峰值 5 分（找不到鎖定預測，無法算誤差）",
         "phasePost": "—",
         "forecast": "—",
         "verdict": "⏳ 實測待驗證",
@@ -95,7 +95,7 @@
         "beauty": {
           "predicted": null,
           "peakScore": 5,
-          "avgScore": 5.6,
+          "avgScore": 5.0,
           "peakOffsetMin": -40,
           "verdict": "PENDING",
           "verdictBadge": "⏳ 無法比對",
@@ -107,13 +107,13 @@
       "verified": 2,
       "pending": 0,
       "bestStation": "hongludi",
-      "bestScore": 19,
+      "bestScore": 38,
       "worstError": null,
       "meanError": null
     },
     "summaryAnalysis": {
       "atmosphericReason": "本場預報雲量細項未隨鎖定檔存下。",
-      "modelPerformance": "🔥 火燒雲：實測平均 5.0 分、峰值 5 分，本場無預報可比對。🌅 天空美感：實測平均 19.3 分、峰值 19 分（T-20），本場無預報可比對。"
+      "modelPerformance": "🔥 火燒雲：實測平均 5.0 分、峰值 5 分，本場無預報可比對。🌅 天空美感：實測平均 21.0 分、峰值 38 分（T+0），本場無預報可比對。"
     }
   },
   {

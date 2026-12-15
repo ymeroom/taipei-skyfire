@@ -24,11 +24,11 @@
       ]
     },
     "verification": {
-      "avgScore": 19.3,
-      "peakScore": 19,
-      "peakOffsetMin": -20,
+      "avgScore": 21.0,
+      "peakScore": 38,
+      "peakOffsetMin": 0,
       "peakSide": "pre-sunrise",
-      "verifiedAt": "2026-12-15T00:13:29.345576+00:00",
+      "verifiedAt": "2026-12-15T01:01:50.307956+00:00",
       "beautyScorerVersion": 2,
       "status": "no_locked_prediction",
       "reason": "找不到對應的鎖定預測，已有實測分數但無法計算誤差",
@@ -67,11 +67,11 @@
       ]
     },
     "verification": {
-      "avgScore": 5.6,
+      "avgScore": 5.0,
       "peakScore": 5,
       "peakOffsetMin": -40,
       "peakSide": "pre-sunrise",
-      "verifiedAt": "2026-12-15T00:13:29.344150+00:00",
+      "verifiedAt": "2026-12-15T01:01:50.306071+00:00",
       "beautyScorerVersion": 2,
       "status": "no_locked_prediction",
       "reason": "找不到對應的鎖定預測，已有實測分數但無法計算誤差",
@@ -79,8 +79,8 @@
         "avgScore": null,
         "peakScore": null,
         "peakOffsetMin": null,
-        "okFrameCount": 1,
-        "unreadableFrameCount": 8,
+        "okFrameCount": 0,
+        "unreadableFrameCount": 9,
         "scorerVersion": 2
       }
     }
