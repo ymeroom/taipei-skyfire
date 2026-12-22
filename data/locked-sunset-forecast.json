@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "session": "sunset",
-  "lockedAt": "2026-12-21T07:30:06.349Z",
+  "lockedAt": "2026-12-22T07:30:20.186Z",
   "skyfire": {
-    "score": 5,
+    "score": 10,
     "rating": {
-      "level": "OVERCAST",
-      "badge": "陰沉沉寂",
-      "icon": "☁️",
-      "color": "#5A6275",
-      "secondaryColor": "#394150",
-      "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
-      "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
+      "level": "CLEAR",
+      "badge": "晴空無雲",
+      "icon": "🌇",
+      "color": "#7B88A8",
+      "secondaryColor": "#A0AEC0",
+      "summary": "高中空幾乎無雲，沒有雲層可被染紅，不會有火燒雲；地平線的橘色暮光請看各機位的天空美感分。",
+      "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 15,
-      "lowCloudPenalty": 37,
-      "horizonScore": 2,
+      "cloudQualityScore": 0,
+      "lowCloudPenalty": 0,
+      "horizonScore": 28,
       "visibilityScore": 15,
-      "horizonClearance": 6,
+      "horizonClearance": 94,
       "visKm": 30.3,
       "aqi": 45,
       "aqiModifier": 2,
-      "clearSkyUncappedScore": 5
+      "clearSkyUncappedScore": 53
     },
     "diagnostics": [
       {
@@ -31,14 +31,14 @@
         "desc": "高雲量僅 0%，上方缺少大面積紅色漫射反光板。"
       },
       {
-        "label": "中空立體高積雲 (2,000-6,000m)",
-        "status": "optimal",
-        "desc": "中雲量達 27%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+        "label": "中空雲層 (2,000-6,000m)",
+        "status": "low",
+        "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
       },
       {
         "label": "遠方西方（台灣海峽/海平面）透光窗",
-        "status": "bad",
-        "desc": "低雲遮蔽高達 69%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
+        "status": "optimal",
+        "desc": "低雲遮蔽極低 (2%)，透光窗達 94%，夕陽/晨光無阻直射雲底！"
       },
       {
         "label": "大氣能見度與通透度",
@@ -57,165 +57,165 @@
   },
   "weather": {
     "cloudHigh": 0,
-    "cloudMid": 27,
-    "cloudLow": 69,
-    "cloudTotal": 74,
+    "cloudMid": 0,
+    "cloudLow": 2,
+    "cloudTotal": 2,
     "humidity": 71,
     "precipProb": 0,
     "visibilityKm": 30.3,
-    "aqiForecast": 70,
-    "pm25": 21.9,
-    "aod": 0.32
+    "aqiForecast": 59,
+    "pm25": 12.6,
+    "aod": 0.2
   },
   "stations": {
     "dadaocheng": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "beautyScore": 32,
-      "weather": {
-        "cloudHigh": 0,
-        "cloudMid": 27,
-        "cloudLow": 69,
-        "cloudTotal": 74,
-        "humidity": 71,
-        "precipProb": 0,
-        "visibilityKm": 30.3,
-        "aqiForecast": 70,
-        "pm25": 21.9,
-        "aod": 0.32
-      },
-      "metrics": {
-        "horizonClearance": 6,
-        "visKm": 30.3,
-        "aqi": 45,
-        "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
-      }
-    },
-    "xiangshan": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "beautyScore": 26,
-      "weather": {
-        "cloudHigh": 0,
-        "cloudMid": 21,
-        "cloudLow": 93,
-        "cloudTotal": 93,
-        "humidity": 71,
-        "precipProb": 0,
-        "visibilityKm": 27.8,
-        "aqiForecast": 70,
-        "pm25": 21.9,
-        "aod": 0.32
-      },
-      "metrics": {
-        "horizonClearance": 0,
-        "visKm": 27.8,
-        "aqi": 45,
-        "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
-      }
-    },
-    "tamsui": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "beautyScore": 80,
-      "weather": {
-        "cloudHigh": 0,
-        "cloudMid": 7,
-        "cloudLow": 84,
-        "cloudTotal": 85,
-        "humidity": 65,
-        "precipProb": 24,
-        "visibilityKm": 29.7,
-        "aqiForecast": 70,
-        "pm25": 21.9,
-        "aod": 0.32
-      },
-      "metrics": {
-        "horizonClearance": 0,
-        "visKm": 29.7,
-        "aqi": 45,
-        "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
-      }
-    },
-    "bali": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "beautyScore": 40,
-      "weather": {
-        "cloudHigh": 0,
-        "cloudMid": 7,
-        "cloudLow": 84,
-        "cloudTotal": 85,
-        "humidity": 65,
-        "precipProb": 24,
-        "visibilityKm": 29.7,
-        "aqiForecast": 70,
-        "pm25": 21.9,
-        "aod": 0.32
-      },
-      "metrics": {
-        "horizonClearance": 0,
-        "visKm": 29.7,
-        "aqi": 45,
-        "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
-      }
-    },
-    "maokong": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
       "beautyScore": 55,
       "weather": {
         "cloudHigh": 0,
-        "cloudMid": 21,
-        "cloudLow": 93,
-        "cloudTotal": 93,
+        "cloudMid": 0,
+        "cloudLow": 2,
+        "cloudTotal": 2,
         "humidity": 71,
         "precipProb": 0,
-        "visibilityKm": 27.8,
-        "aqiForecast": 53,
-        "pm25": 18,
-        "aod": 0.26
+        "visibilityKm": 30.3,
+        "aqiForecast": 59,
+        "pm25": 12.6,
+        "aod": 0.2
       },
       "metrics": {
-        "horizonClearance": 0,
-        "visKm": 27.8,
+        "horizonClearance": 94,
+        "visKm": 30.3,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
+        "clearSkyUncappedScore": 53
+      }
+    },
+    "xiangshan": {
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 36,
+      "weather": {
+        "cloudHigh": 0,
+        "cloudMid": 1,
+        "cloudLow": 10,
+        "cloudTotal": 10,
+        "humidity": 72,
+        "precipProb": 0,
+        "visibilityKm": 25.9,
+        "aqiForecast": 59,
+        "pm25": 12.6,
+        "aod": 0.2
+      },
+      "metrics": {
+        "horizonClearance": 87,
+        "visKm": 25.9,
+        "aqi": 45,
+        "aqiModifier": 2,
+        "clearSkyUncappedScore": 52
+      }
+    },
+    "tamsui": {
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 86,
+      "weather": {
+        "cloudHigh": 0,
+        "cloudMid": 0,
+        "cloudLow": 2,
+        "cloudTotal": 2,
+        "humidity": 66,
+        "precipProb": 0,
+        "visibilityKm": 29.7,
+        "aqiForecast": 59,
+        "pm25": 12.6,
+        "aod": 0.2
+      },
+      "metrics": {
+        "horizonClearance": 88,
+        "visKm": 29.7,
+        "aqi": 45,
+        "aqiModifier": 2,
+        "clearSkyUncappedScore": 51
+      }
+    },
+    "bali": {
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 75,
+      "weather": {
+        "cloudHigh": 0,
+        "cloudMid": 0,
+        "cloudLow": 2,
+        "cloudTotal": 2,
+        "humidity": 66,
+        "precipProb": 0,
+        "visibilityKm": 29.7,
+        "aqiForecast": 59,
+        "pm25": 12.6,
+        "aod": 0.2
+      },
+      "metrics": {
+        "horizonClearance": 86,
+        "visKm": 29.7,
+        "aqi": 45,
+        "aqiModifier": 2,
+        "clearSkyUncappedScore": 51
+      }
+    },
+    "maokong": {
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 80,
+      "weather": {
+        "cloudHigh": 0,
+        "cloudMid": 1,
+        "cloudLow": 10,
+        "cloudTotal": 10,
+        "humidity": 72,
+        "precipProb": 0,
+        "visibilityKm": 25.9,
+        "aqiForecast": 52,
+        "pm25": 8.8,
+        "aod": 0.14
+      },
+      "metrics": {
+        "horizonClearance": 86,
+        "visKm": 25.9,
+        "aqi": 45,
+        "aqiModifier": 2,
+        "clearSkyUncappedScore": 51
       }
     },
     "jiufen": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "beautyScore": 27,
+      "score": 10,
+      "rating": "晴空無雲",
+      "color": "#7B88A8",
+      "beautyScore": 53,
       "weather": {
         "cloudHigh": 0,
-        "cloudMid": 21,
-        "cloudLow": 100,
-        "cloudTotal": 100,
-        "humidity": 75,
-        "precipProb": 35,
-        "visibilityKm": 15.9,
-        "aqiForecast": 62,
-        "pm25": 17.8,
-        "aod": 0.28
+        "cloudMid": 5,
+        "cloudLow": 27,
+        "cloudTotal": 30,
+        "humidity": 68,
+        "precipProb": 10,
+        "visibilityKm": 15.8,
+        "aqiForecast": 55,
+        "pm25": 9.3,
+        "aod": 0.22
       },
       "metrics": {
-        "horizonClearance": 0,
-        "visKm": 15.9,
+        "horizonClearance": 69,
+        "visKm": 15.8,
         "aqi": 45,
         "aqiModifier": 2,
-        "clearSkyUncappedScore": 5
+        "clearSkyUncappedScore": 42
       }
     }
   }
