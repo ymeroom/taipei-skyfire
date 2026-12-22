@@ -36,7 +36,7 @@
       "beauty": {
         "predicted": null,
         "peakScore": 5,
-        "avgScore": 7.8,
+        "avgScore": 7.6,
         "peakOffsetMin": 0,
         "verdict": "PENDING",
         "verdictBadge": "⏳ 無法比對",
@@ -49,7 +49,7 @@
         "icon": "⛰️",
         "tag": "新北觀光・雙北盆地俯瞰晨光",
         "phasePrep": "—",
-        "phasePeak": "平均 7.8 分・峰值 5 分（找不到鎖定預測，無法算誤差）",
+        "phasePeak": "平均 7.6 分・峰值 5 分（找不到鎖定預測，無法算誤差）",
         "phasePost": "—",
         "forecast": "—",
         "verdict": "⏳ 實測待驗證",
@@ -66,7 +66,7 @@
         "beauty": {
           "predicted": null,
           "peakScore": 5,
-          "avgScore": 7.8,
+          "avgScore": 7.6,
           "peakOffsetMin": 0,
           "verdict": "PENDING",
           "verdictBadge": "⏳ 無法比對",
@@ -113,7 +113,7 @@
     },
     "summaryAnalysis": {
       "atmosphericReason": "本場預報雲量細項未隨鎖定檔存下。",
-      "modelPerformance": "🔥 火燒雲：實測平均 5.0 分、峰值 5 分，本場無預報可比對。🌅 天空美感：實測平均 7.8 分、峰值 5 分，本場無預報可比對。"
+      "modelPerformance": "🔥 火燒雲：實測平均 5.0 分、峰值 5 分，本場無預報可比對。🌅 天空美感：實測平均 7.6 分、峰值 5 分，本場無預報可比對。"
     }
   },
   {
