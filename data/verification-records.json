@@ -44,17 +44,17 @@
       ]
     },
     "verification": {
-      "avgScore": 17.8,
-      "peakScore": 31,
+      "avgScore": 16.8,
+      "peakScore": 28,
       "peakOffsetMin": 20,
       "peakSide": "post-sunset",
-      "verifiedAt": "2026-12-23T11:46:43.511620+00:00",
+      "verifiedAt": "2026-12-23T13:04:01.825734+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 43.2,
+      "errorAvgAbsolute": 44.2,
       "verdictAvg": "MISMATCH",
       "verdictAvgBadge": "⚠️ 出現偏差需校準",
-      "errorPeakAbsolute": 30,
+      "errorPeakAbsolute": 33,
       "verdictPeak": "MISMATCH",
       "verdictPeakBadge": "⚠️ 出現偏差需校準",
       "fireCloud": {
@@ -71,7 +71,7 @@
       },
       "beauty": {
         "predicted": 85,
-        "errorPeakAbsolute": 54,
+        "errorPeakAbsolute": 57,
         "verdictPeak": "MISMATCH",
         "verdictPeakBadge": "⚠️ 出現偏差需校準"
       }
@@ -122,19 +122,19 @@
       ]
     },
     "verification": {
-      "avgScore": 22.2,
-      "peakScore": 40,
+      "avgScore": 22.3,
+      "peakScore": 42,
       "peakOffsetMin": 20,
       "peakSide": "post-sunset",
-      "verifiedAt": "2026-12-23T11:46:43.510477+00:00",
+      "verifiedAt": "2026-12-23T13:04:01.825364+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 26.8,
+      "errorAvgAbsolute": 26.7,
       "verdictAvg": "MISMATCH",
       "verdictAvgBadge": "⚠️ 出現偏差需校準",
-      "errorPeakAbsolute": 9,
-      "verdictPeak": "SLIGHT_DEVIATION",
-      "verdictPeakBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "errorPeakAbsolute": 7,
+      "verdictPeak": "EXACT_MATCH",
+      "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)",
       "fireCloud": {
         "avgScore": 5.0,
         "peakScore": 5,
@@ -149,7 +149,7 @@
       },
       "beauty": {
         "predicted": 58,
-        "errorPeakAbsolute": 18,
+        "errorPeakAbsolute": 16,
         "verdictPeak": "SLIGHT_DEVIATION",
         "verdictPeakBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)"
       }
@@ -200,17 +200,17 @@
       ]
     },
     "verification": {
-      "avgScore": 34.8,
-      "peakScore": 45,
+      "avgScore": 35.2,
+      "peakScore": 44,
       "peakOffsetMin": 0,
       "peakSide": "post-sunset",
-      "verifiedAt": "2026-12-23T11:46:43.509360+00:00",
+      "verifiedAt": "2026-12-23T13:04:01.825011+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 16.200000000000003,
+      "errorAvgAbsolute": 15.799999999999997,
       "verdictAvg": "SLIGHT_DEVIATION",
       "verdictAvgBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-      "errorPeakAbsolute": 6,
+      "errorPeakAbsolute": 7,
       "verdictPeak": "EXACT_MATCH",
       "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)",
       "fireCloud": {
@@ -227,7 +227,7 @@
       },
       "beauty": {
         "predicted": 75,
-        "errorPeakAbsolute": 30,
+        "errorPeakAbsolute": 31,
         "verdictPeak": "MISMATCH",
         "verdictPeakBadge": "⚠️ 出現偏差需校準"
       }
@@ -278,21 +278,21 @@
       ]
     },
     "verification": {
-      "avgScore": 58.3,
+      "avgScore": 58.0,
       "peakScore": 94,
       "peakOffsetMin": 20,
       "peakSide": "post-sunset",
-      "verifiedAt": "2026-12-23T11:46:43.508228+00:00",
+      "verifiedAt": "2026-12-23T13:04:01.824649+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 7.299999999999997,
+      "errorAvgAbsolute": 7.0,
       "verdictAvg": "EXACT_MATCH",
       "verdictAvgBadge": "🎯 極致精準 (誤差 ≤ 8分)",
       "errorPeakAbsolute": 43,
       "verdictPeak": "MISMATCH",
       "verdictPeakBadge": "⚠️ 出現偏差需校準",
       "fireCloud": {
-        "avgScore": 16.0,
+        "avgScore": 16.6,
         "peakScore": 47,
         "peakOffsetMin": 20,
         "okFrameCount": 9,
@@ -434,17 +434,17 @@
       ]
     },
     "verification": {
-      "avgScore": 18.8,
-      "peakScore": 37,
+      "avgScore": 18.3,
+      "peakScore": 36,
       "peakOffsetMin": 20,
       "peakSide": "post-sunset",
-      "verifiedAt": "2026-12-23T11:46:43.505633+00:00",
+      "verifiedAt": "2026-12-23T13:04:01.823901+00:00",
       "beautyScorerVersion": 2,
       "status": "verified_completed",
-      "errorAvgAbsolute": 42.2,
+      "errorAvgAbsolute": 42.7,
       "verdictAvg": "MISMATCH",
       "verdictAvgBadge": "⚠️ 出現偏差需校準",
-      "errorPeakAbsolute": 24,
+      "errorPeakAbsolute": 25,
       "verdictPeak": "MISMATCH",
       "verdictPeakBadge": "⚠️ 出現偏差需校準",
       "fireCloud": {
@@ -461,7 +461,7 @@
       },
       "beauty": {
         "predicted": 37,
-        "errorPeakAbsolute": 0,
+        "errorPeakAbsolute": 1,
         "verdictPeak": "EXACT_MATCH",
         "verdictPeakBadge": "🎯 極致精準 (誤差 ≤ 8分)"
       }
